@@ -1,0 +1,304 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\s\u0131nema_otomosyonu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\seansformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\seansformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\seansformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\seansformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|c:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\entity\\salon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\entity\\salon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\girisformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\girisformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\salonformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\salonformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\salonformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\salonformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\entity\\sinemamodulleri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\entity\\sinemamodulleri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\filmformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\filmformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\filmformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\filmformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\anamenuformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\anamenuformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\entity\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\entity\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\anamenuformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\anamenuformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\girisformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\girisformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\filmformu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\filmformu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\seansformu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\seansformu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GirisFormu.cs [Design]",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\GirisFormu.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\GirisFormu.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\GirisFormu.cs [Design]",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\GirisFormu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T18:07:04.439Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GirisFormu.cs",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\GirisFormu.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\GirisFormu.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\GirisFormu.cs",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\GirisFormu.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwC4AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T18:09:06.437Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AnaMenuFormu.cs [Design]",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\AnaMenuFormu.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\AnaMenuFormu.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\AnaMenuFormu.cs [Design]",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\AnaMenuFormu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:02:07.031Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AnaMenuFormu.cs",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\AnaMenuFormu.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\AnaMenuFormu.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\AnaMenuFormu.cs",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\AnaMenuFormu.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:02:32.003Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FilmFormu.cs [Design]",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\FilmFormu.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\FilmFormu.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\FilmFormu.cs [Design]",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\FilmFormu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T11:22:07.208Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FilmFormu.cs",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\FilmFormu.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\FilmFormu.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\FilmFormu.cs",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\FilmFormu.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAowFAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:35:05.638Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Film.cs",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\Entity\\Film.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\Entity\\Film.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\Entity\\Film.cs",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\Entity\\Film.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T11:26:29.893Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SalonFormu.cs [Design]",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\SalonFormu.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\SalonFormu.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\SalonFormu.cs [Design]",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\SalonFormu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T10:59:19.096Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SalonFormu.cs",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\SalonFormu.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\SalonFormu.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\SalonFormu.cs",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\SalonFormu.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAEwGgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T11:07:49.375Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SeansFormu.cs",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\SeansFormu.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\SeansFormu.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\SeansFormu.cs",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\SeansFormu.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAYwOEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T12:29:32.471Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SeansFormu.cs [Design]",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\SeansFormu.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\SeansFormu.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\SeansFormu.cs [Design]",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\SeansFormu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T18:51:10.112Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Salon.cs",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\Entity\\Salon.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\Entity\\Salon.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\Entity\\Salon.cs",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\Entity\\Salon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T11:05:06.354Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SeansFormu.Designer.cs",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\SeansFormu.Designer.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\SeansFormu.Designer.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\SeansFormu.Designer.cs",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\SeansFormu.Designer.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAnwHgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T16:20:19.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FilmFormu.Designer.cs",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\FilmFormu.Designer.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\FilmFormu.Designer.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\FilmFormu.Designer.cs",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\FilmFormu.Designer.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAIwJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T16:19:38.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\App.config",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\App.config",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\App.config",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-19T21:49:53.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Context.cs",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\Context.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\Context.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\Context.cs",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T21:46:57.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SinemaModulleri.cs",
+              "DocumentMoniker": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\Entity\\SinemaModulleri.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\Entity\\SinemaModulleri.cs",
+              "ToolTip": "C:\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\Entity\\SinemaModulleri.cs",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\Entity\\SinemaModulleri.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T08:53:16.101Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

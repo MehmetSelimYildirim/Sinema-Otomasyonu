@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\memoy\\OneDrive\\Desktop\\s\u0131nema_otomosyonu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|c:\\users\\memoy\\onedrive\\desktop\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\seansformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\seansformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\Users\\memoy\\OneDrive\\Desktop\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\salonformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\salonformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\Users\\memoy\\OneDrive\\Desktop\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\girisformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\girisformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\Users\\memoy\\OneDrive\\Desktop\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\filmformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\filmformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|C:\\Users\\memoy\\OneDrive\\Desktop\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\anamenuformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08C96D53-1C8B-40BE-97AB-3DF99B9578E0}|s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu.csproj|solutionrelative:s\u0131nema_otomosyonu\\anamenuformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SeansFormu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\memoy\\OneDrive\\Desktop\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\SeansFormu.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\SeansFormu.cs",
+              "ToolTip": "C:\\Users\\memoy\\OneDrive\\Desktop\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\SeansFormu.cs [Design]",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\SeansFormu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T18:40:58.226Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SalonFormu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\memoy\\OneDrive\\Desktop\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\SalonFormu.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\SalonFormu.cs",
+              "ToolTip": "C:\\Users\\memoy\\OneDrive\\Desktop\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\SalonFormu.cs [Design]",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\SalonFormu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T18:40:55.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GirisFormu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\memoy\\OneDrive\\Desktop\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\GirisFormu.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\GirisFormu.cs",
+              "ToolTip": "C:\\Users\\memoy\\OneDrive\\Desktop\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\GirisFormu.cs [Design]",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\GirisFormu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T18:40:53.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FilmFormu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\memoy\\OneDrive\\Desktop\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\FilmFormu.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\FilmFormu.cs",
+              "ToolTip": "C:\\Users\\memoy\\OneDrive\\Desktop\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\FilmFormu.cs [Design]",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\FilmFormu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T18:40:52.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AnaMenuFormu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\memoy\\OneDrive\\Desktop\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\AnaMenuFormu.cs",
+              "RelativeDocumentMoniker": "s\u0131nema_otomosyonu\\AnaMenuFormu.cs",
+              "ToolTip": "C:\\Users\\memoy\\OneDrive\\Desktop\\s\u0131nema_otomosyonu\\s\u0131nema_otomosyonu\\AnaMenuFormu.cs [Design]",
+              "RelativeToolTip": "s\u0131nema_otomosyonu\\AnaMenuFormu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T18:40:48.532Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
